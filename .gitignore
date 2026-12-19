@@ -1,0 +1,7 @@
+# Artefatos de compilação e testes
+build/
+*.o
+*.a
+
+# Chaves privadas nunca são versionadas
+chaves/*.privada.pem

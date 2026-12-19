@@ -1,0 +1,45 @@
+name: Publicar pacotes
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "releases/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    name: Publicar no GitHub Releases
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Ler a versão
+        id: versao
+        run: echo "tag=v$(cat releases/VERSAO)" >> "$GITHUB_OUTPUT"
+
+      - name: Publicar os arquivos de releases/
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.versao.outputs.tag }}
+        run: |
+          mapfile -t arquivos < <(find releases -type f ! -name VERSAO ! -name README.md | sort)
+          if [ ${#arquivos[@]} -eq 0 ]; then
+            echo "Nada para publicar em releases/"
+            exit 0
+          fi
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" "${arquivos[@]}" --clobber
+          else
+            gh release create "$TAG" "${arquivos[@]}" \
+              --title "BoLinux Gerenciador de Pacotes $TAG" \
+              --notes "Artefatos publicados automaticamente a partir de releases/."
+          fi
