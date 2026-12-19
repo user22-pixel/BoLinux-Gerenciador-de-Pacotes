@@ -26,7 +26,7 @@ int main(void)
 
     /* Validade */
     VERIFICAR(versao_valida("0.1.0"), "0.1.0 válida");
-    VERIFICAR(versao_valida("0.7.2026-r1"), "0.7.2026-r1 válida");
+    VERIFICAR(versao_valida("0.8.2026-r1"), "0.8.2026-r1 válida");
     VERIFICAR(!versao_valida(""), "vazia inválida");
     VERIFICAR(!versao_valida("1.0 espaço"), "espaço inválido");
     VERIFICAR(!versao_valida("1/0"), "barra inválida");

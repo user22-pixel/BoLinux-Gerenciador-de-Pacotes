@@ -18,7 +18,7 @@ formato = 1
 [pacote]
 nome = bolsh
 versao = 0.1.0
-build = 0.7.2026
+build = 0.8.2026
 arquitetura = x86_64
 descricao = Shell interativo do BoLinux
 dependencia = libbo >= 0.1.0
