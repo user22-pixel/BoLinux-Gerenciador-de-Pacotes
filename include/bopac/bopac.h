@@ -8,7 +8,7 @@
 
 #include <stddef.h>
 
-#define BOPAC_VERSAO "0.1.0"
+#define BOPAC_VERSAO "0.1"
 
 /* Códigos de retorno: 0 é sucesso; os negativos são erros. */
 enum {

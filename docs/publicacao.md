@@ -6,7 +6,7 @@ Os artefatos finais ficam em `releases/` neste repositório:
 
 ```
 releases/
-├── VERSAO                      versão publicada (ex.: 0.1.0)
+├── VERSAO                      versão publicada (ex.: 0.1)
 ├── README.md
 ├── indice.bop                  índice assinado
 ├── indice.bop.assinatura
