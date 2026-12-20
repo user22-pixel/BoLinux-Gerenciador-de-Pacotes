@@ -9,7 +9,7 @@ Este repositório é independente do repositório principal do BoLinux. Ele
 cuida da infraestrutura de pacotes e publica os pacotes finais em
 `releases/`.
 
-## Estado atual (v0.1)
+## Estado atual (v0.2)
 
 A base técnica está implementada em C (biblioteca `libbopac`) e testada
 com servidores HTTP/HTTPS locais:

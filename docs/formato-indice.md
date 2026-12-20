@@ -14,7 +14,7 @@ gerado = 2026-12-19T12:00:00Z
 [pacote]
 nome = bolsh
 versao = 0.1.0
-build = 0.10.2026
+build = 0.11.2026
 arquitetura = x86_64
 descricao = Shell interativo do BoLinux
 data = 2026-12-19T12:00:00Z
@@ -41,7 +41,7 @@ caminho = pacotes/bolsh/bolsh-0.1.0-x86_64.bop
 | --- | --- | --- |
 | `nome` | sim | nome do pacote |
 | `versao` | sim | versão (comparável por `versao_comparar`) |
-| `build` | não | identidade da compilação (ex.: `0.10.2026`) |
+| `build` | não | identidade da compilação (ex.: `0.11.2026`) |
 | `arquitetura` | sim | `x86_64`, `qualquer` etc. |
 | `descricao` | não | descrição curta |
 | `data` | não | data de publicação do pacote (ISO 8601, UTC); o `gerar-indice` preenche com o momento da publicação se o manifesto não trouxer |

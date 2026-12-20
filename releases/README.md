@@ -32,11 +32,11 @@ O nome de cada arquivo segue:
 
 ```
 bolinux-<componente>-<versao>-<build>.bop
-ex.: bolinux-nucleo-0.1-0.10.2026.bop
+ex.: bolinux-nucleo-0.2-0.11.2026.bop
 ```
 
-- A versão é a do BoLinux (`0.1`, sem o prefixo `v`) e o `build` identifica
-  a compilação (ex.: `0.10.2026`).
+- A versão é a do BoLinux (`0.2`, sem o prefixo `v`) e o `build` identifica
+  a compilação (ex.: `0.11.2026`).
 - A arquitetura fica no manifesto do pacote (`x86_64`).
 - Os pacotes são gerados pelo `./gerar-pacotes.sh` do repositório
   principal, que também assina o índice com a chave do repositório.
