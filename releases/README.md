@@ -20,11 +20,11 @@ Cada build do BoLinux tem o seu próprio pacote, com o nome:
 
 ```
 bolinux-<versao>-<build>.bop
-ex.: bolinux-0.1-0.8.2026.bop
+ex.: bolinux-0.1-0.9.2026.bop
 ```
 
 - A versão é a do BoLinux (`0.1`, sem sufixo) e o `build` identifica a
-  compilação (ex.: `0.8.2026`).
+  compilação (ex.: `0.9.2026`).
 - A arquitetura não entra no nome: o pacote é do sistema BoLinux inteiro.
 - A geração **não é automática**: o pacote é criado apenas quando
   solicitado.
