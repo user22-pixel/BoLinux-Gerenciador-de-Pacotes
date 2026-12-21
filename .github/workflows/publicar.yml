@@ -24,7 +24,7 @@ jobs:
 
       - name: Ler a versão
         id: versao
-        run: echo "tag=v$(cat releases/VERSAO)" >> "$GITHUB_OUTPUT"
+        run: echo "tag=$(cat releases/VERSAO)" >> "$GITHUB_OUTPUT"
 
       - name: Publicar os arquivos de releases/
         env:

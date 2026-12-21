@@ -6,7 +6,7 @@ Os artefatos finais ficam em `releases/` neste repositório:
 
 ```
 releases/
-├── VERSAO                      versão publicada (ex.: 0.1)
+├── VERSAO                      tag do Release (ex.: BoLinux)
 ├── README.md
 ├── indice.bop                  índice assinado
 ├── indice.bop.assinatura
@@ -20,7 +20,7 @@ releases/
 branch `main` (ou manualmente):
 
 1. lê `releases/VERSAO`;
-2. cria (ou reaproveita) o GitHub Release `v<VERSAO>` neste repositório;
+2. cria (ou reaproveita) o GitHub Release `<VERSAO>` neste repositório;
 3. envia todos os arquivos de `releases/` como artefatos do release.
 
 É um mecanismo próprio, independente do repositório principal do
@@ -30,7 +30,7 @@ BoLinux: o BoLinux não é notificado nem versiona esses arquivos.
 
 O catálogo aponta para onde os arquivos estiverem:
 
-- **GitHub Releases** (padrão): `.../releases/download/v<VERSAO>/`
+- **GitHub Releases** (padrão): `.../releases/download/<VERSAO>/`
 - **servidor próprio:** qualquer pasta servida por HTTP/HTTPS
 - **espelho/CDN:** URLs alternativas no campo `espelho`
 
@@ -49,7 +49,7 @@ a `url` no catálogo - os metadados e as assinaturas continuam válidos.
 # 3. copie os artefatos para releases/ e suba a versão
 cp repositorio/indice.bop repositorio/indice.bop.assinatura releases/
 cp chaves/principal.publica.pem releases/
-echo 0.2.0 > releases/VERSAO
+echo BoLinux > releases/VERSAO
 ```
 
 A chave privada nunca é publicada: a assinatura é feita antes ou em um
