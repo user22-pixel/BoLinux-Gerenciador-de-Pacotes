@@ -306,6 +306,11 @@ static int comparar_pacotes(const void *a, const void *b)
     if (versao != 0)
         return versao;
 
+    /* Mesma versão: a build mais nova vem antes (é sempre o número 1). */
+    int build = versao_comparar(pb->build, pa->build);
+    if (build != 0)
+        return build;
+
     return strcmp(pa->arquitetura, pb->arquitetura);
 }
 

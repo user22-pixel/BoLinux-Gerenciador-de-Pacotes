@@ -31,7 +31,7 @@ formato = 1
 
 [repositorio]
 nome = principal
-url = https://github.com/user22-pixel/BoLinux-Gerenciador-de-Pacotes/releases/download/v0.1
+url = https://github.com/user22-pixel/BoLinux-Gerenciador-de-Pacotes/releases/download/BoLinux
 espelho = https://exemplo.bolinux.org/repositorio/principal
 chave = chaves/principal.publica.pem
 prioridade = 10
