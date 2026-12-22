@@ -38,7 +38,7 @@ formato = 1
 [pacote]
 nome = teste
 versao = 1.2.3
-build = 0.17.2026
+build = 0.18.2026
 arquitetura = x86_64
 descricao = Pacote de teste da infraestrutura
 dependencia = libbo >= 0.1
